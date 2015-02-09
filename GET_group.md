@@ -1,6 +1,6 @@
 # GET group/gp/group_id or group/gc/group_id
 
-This method returns a group of process (using `gp/group_id`) or a group of coefficient (using `gc/group_id`).
+This methods return a group of process (using `gp/group_id`) or a group of coefficient (using `gc/group_id`).
 
 The following JSON code snippet shows a process group object having two dimensions both containing one keyword. The important attributes are the `dimensions`, the `sourceRelations` and the `elementsImpactsAndFlows`:
 
