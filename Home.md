@@ -12,3 +12,4 @@ All the API methods return JSON formatted data.
 
 * [[Get the category tree|GET_categories]]
 * [[Get a process group or a coefficient group|GET_group]]
+* [[Get a single process or a single coefficient|GET_process_or_coefficient]]
