@@ -4,7 +4,7 @@
 
 The CarbonDB rest API provides an access to the [CarbonDB](http://www.carbondb.org) data.
 
-You can access all the API methods prefixing the following calls with http://www.carbondb.org. All the API calls must be postfixed with the version name (currently, only `latest` and `wip` are available).
+You can access all the API methods prefixing the API calls with `http://www.carbondb.org`. All the API calls must be prefixed with the version name (currently, only `latest` and `wip` are available).
 
 For instance, if you want to get all the categories of the latest from CarbonDB, you would call `http://www.carbondb.org/categories/latest`.
 
